@@ -1,0 +1,160 @@
+/* src/components/home/HomeScreen.module.css */
+.container {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profileMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  background-color: var(--primary-bg);
+  color: var(--primary);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.greeting {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+}
+
+.userName {
+  font-size: 1rem;
+  color: var(--dark);
+}
+
+.roleToggle {
+  background-color: var(--gray-100);
+  border-radius: 20px;
+  padding: 3px;
+  display: flex;
+}
+
+.roleToggle button {
+  border: none;
+  background: transparent;
+  padding: 6px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.roleToggle .activeRole {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.heroCard {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heroText h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.heroText p {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.searchCard {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-100);
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+}
+
+.inputGroup input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 0.9rem;
+  color: var(--dark);
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--gray-200);
+  margin: 0.25rem 0;
+}
+
+.startPin {
+  color: var(--primary);
+}
+.destPin {
+  color: #ef4444;
+}
+
+.vehicleTypeSelection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.typeBox {
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: var(--gray-700);
+  transition: all 0.2s ease;
+}
+
+.typeBox.activeType {
+  border-color: var(--primary);
+  background-color: var(--primary-bg);
+  color: var(--primary);
+}
+
+.findBtn {
+  width: 100%;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
